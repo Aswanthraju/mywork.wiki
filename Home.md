@@ -10,11 +10,11 @@ Dragonscaler scale's up when current healthy instances are less than required, s
 
 2. Scale down process 
 ```
-        * chooses instance having less cpu resources
-        * makes a request to wowza to make this instance unhealthy and sets as ineligible.
-                                or
-        * When an instance is unavailable and has 0 streams, it gets removed from instance group and target 
-          pools and then gets deleted.
+             * Chooses instance having less cpu resources
+             * Makes a request to wowza to make this instance unhealthy and sets as ineligible.                                   
+                                OR
+             * When an instance is unavailable and has 0 streams, it gets removed from instance group and target            
+              pools and then gets deleted.
 ```
 3. Load distribution
 
